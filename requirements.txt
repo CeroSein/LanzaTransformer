@@ -1,0 +1,4 @@
+# Local CPU chat. The Colab notebooks manage training dependencies.
+torch>=2.6,<3
+numpy>=1.26,<3
+tokenizers>=0.20,<1
